@@ -34,3 +34,9 @@ Communication-Systems/**/*.mat binary
 Object-Oriented-Modeling-of-Digital-Systems/**/*.v linguist-language=Verilog
 Object-Oriented-Modeling-of-Digital-Systems/**/*.h linguist-language=C++
 Object-Oriented-Modeling-of-Digital-Systems/**/*.jpg binary
+Core-Based-Embedded-System-Design/**/*.v linguist-language=Verilog
+Core-Based-Embedded-System-Design/**/*.sv linguist-language=SystemVerilog
+Core-Based-Embedded-System-Design/**/*.hex linguist-generated=true
+Core-Based-Embedded-System-Design/**/hardware/cpu/** linguist-vendored=true
+Core-Based-Embedded-System-Design/**/hardware/cpu_aftab/** linguist-vendored=true
+Core-Based-Embedded-System-Design/**/hardware/accelerator/** linguist-vendored=true

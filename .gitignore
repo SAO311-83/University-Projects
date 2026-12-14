@@ -88,3 +88,12 @@ Communication-Systems/02-Noise-and-Quantization/out/B0/**/*.mat
 Object-Oriented-Modeling-of-Digital-Systems/**/sim
 Object-Oriented-Modeling-of-Digital-Systems/**/*.vcd
 Object-Oriented-Modeling-of-Digital-Systems/**/examples/systemc/arman
+Core-Based-Embedded-System-Design/**/work/
+Core-Based-Embedded-System-Design/**/obj/
+Core-Based-Embedded-System-Design/**/*.elf
+Core-Based-Embedded-System-Design/**/*.wlf
+Core-Based-Embedded-System-Design/**/*.vcd
+Core-Based-Embedded-System-Design/**/transcript
+Core-Based-Embedded-System-Design/**/*.mpf
+Core-Based-Embedded-System-Design/**/*.mti
+Core-Based-Embedded-System-Design/**/*.vstf

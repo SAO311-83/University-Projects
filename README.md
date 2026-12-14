@@ -2,7 +2,15 @@
 
 **Arman Ouraie** · College of Engineering, University of Tehran
 
-My engineering coursework at the University of Tehran covers communication systems, control systems, analog electronics, digital logic and software development. Each project includes a guide to the design and its source files.
+My engineering coursework at the University of Tehran covers embedded systems, communication systems, control systems, analog electronics, digital logic and software development. Each project includes a guide to the design and its source files.
+
+## [Core-Based Embedded System Design](Core-Based-Embedded-System-Design) · RISC-V, Verilog, SystemVerilog and C++
+
+| Assignment | Focus |
+| --- | --- |
+| [01 · AFTAB, memory and GPIO polling](Core-Based-Embedded-System-Design/01-AFTAB-and-GPIO) | Connect a RISC-V processor to memory and use GPIO polling for factorials and 2 × 2 matrix products. |
+| [02 · CV32E40P and interrupt-driven GPIO](Core-Based-Embedded-System-Design/02-Interrupt-Driven-GPIO) | Handle input interrupts and stream a 3 × 3 matrix through GPIO. |
+| [03 · Matrix multiplication accelerator](Core-Based-Embedded-System-Design/03-Matrix-Multiplication-Accelerator) | Compare a software product with the output of a memory-mapped 4 × 4 accelerator. |
 
 ## [Object-Oriented Modeling of Digital Systems](Object-Oriented-Modeling-of-Digital-Systems) · C++, Verilog and SystemC
 
