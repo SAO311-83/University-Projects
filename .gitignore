@@ -34,3 +34,9 @@ Logic-Circuits/**/*.wlf
 Logic-Circuits/**/*.mpf
 Logic-Circuits/**/*.mti
 Logic-Circuits/**/transcript
+
+# OrCAD backups and local PSpice simulation results
+Electronics-I/**/*.DBK
+Electronics-I/**/*.dat
+Electronics-I/**/*.sim.1OP
+Electronics-I/**/*.sim.mif

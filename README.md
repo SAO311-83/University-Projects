@@ -2,7 +2,17 @@
 
 **Arman Ouraie** · College of Engineering, University of Tehran
 
-My engineering coursework at the University of Tehran spans digital logic, C++ applications and C programming. Each project has its own source guide and supporting materials.
+My engineering coursework at the University of Tehran covers analog electronics, digital logic and software development. Each project includes a guide to the design and its source files.
+
+## [Electronics I](Electronics-I) · OrCAD and PSpice
+
+The final project builds a three-stage transistor amplifier from the load back to the source. The [English report](Electronics-I/reports/electronics-i-en.pdf) and [Persian submission](Electronics-I/reports/electronics-i-fa.pdf) cover all three designs.
+
+| Design | What to explore |
+| --- | --- |
+| [01 · Output stage](Electronics-I/01-Output-Stage) | Set the DC operating point and choose the load for a 50 kΩ input resistance. |
+| [02 · Two-stage amplifier](Electronics-I/02-Two-Stage-Amplifier) | Balance the swing limits and compare waveforms as the input amplitude increases. |
+| [03 · Three-stage amplifier](Electronics-I/03-Three-Stage-Amplifier) | Trace the source resistance and individual stage gains through the complete circuit. |
 
 ## [Logic Circuits](Logic-Circuits) · SystemVerilog
 

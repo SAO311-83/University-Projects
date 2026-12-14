@@ -1,0 +1,27 @@
+* source PROBLEM3
+R_RC3         0 N04865  302.37
+C_C3         N14863 O1  1uF
+Q_Q2         N04865 O1 N12361 Q2N4355
+R_RC4         N04970 N01607  1k
+C_C4         N04865 O2  1uF
+R_RC1         N14863 N01607  8.6k
+V_VS         N16095 0 DC 0Vdc AC 1Vac
+R_RB5         O2 N01607  327k
+V_VCC         N01607 0 10v
+Q_Q3         N04970 O2 N02321 BC368
+R_RB1         N14707 N01607  50k
+R_RE5         0 N02365  0.5k
+Q_Q1         N14863 N14707 N14985 BC368
+R_RB4         0 O1  180k
+C_C2         0 N14707  1u
+R_RB6         0 O2  360k
+R_RL         0 OUT  7.25
+C_C1         N16034 VVII  10u
+R_RB3         O1 N01607  360k
+R_RE4         N02365 N02321  0.5k
+R_RE2         0 VVII  0.5k
+R_Rs         N16095 N16034  50
+R_RE1         VVII N14985  0.1k
+C_C5         N02365 OUT  1uF
+R_RE3         N12361 N01607  1k
+R_RB2         0 N14707  7.72k

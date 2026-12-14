@@ -1,3 +1,11 @@
 *.pdf binary
 Logic-Circuits/**/netlists/*.sv linguist-generated=true
 Logic-Circuits/**/synthesis/synth.v linguist-generated=true
+Electronics-I/**/*.DSN binary
+Electronics-I/**/*.mrk binary
+Electronics-I/**/*.opj text eol=crlf
+Electronics-I/**/*.net text eol=crlf
+Electronics-I/**/*.cir text eol=crlf
+Electronics-I/**/*.prb text eol=crlf
+Electronics-I/**/*.sim text eol=crlf
+Electronics-I/**/*.ALS text eol=crlf

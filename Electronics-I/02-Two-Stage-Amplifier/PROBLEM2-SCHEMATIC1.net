@@ -1,0 +1,18 @@
+* source PROBLEM2
+R_RC3         0 MIDOUT  302.37
+C_C3         N05873 N05819  1uF
+V_V3         N05873 0 DC 0Vdc AC 1Vac
+Q_Q2         MIDOUT N05819 N12361 Q2N4355
+R_RC4         N04970 N01607  1k
+C_C4         MIDOUT N02294  1uF
+R_RB5         N02294 N01607  327k
+Q_Q3         N04970 N02294 N02321 BC368
+R_RE5         0 N02365  0.5k
+R_RB4         0 N05819  180k
+R_RB6         0 N02294  360k
+R_RL         0 OUT  7.25
+R_RB3         N05819 N01607  360k
+R_RE4         N02365 N02321  0.5k
+R_RE3         N12361 N01607  1k
+C_C5         N02365 OUT  1uF
+V_Vcc         N01607 0 10v

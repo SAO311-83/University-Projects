@@ -1,0 +1,13 @@
+* source PROJECT1
+R_RB5         N00478 N00381  327K
+R_RC4         N00408 N00381  1k
+R_RB6         0 N00478  360k
+R_RE4         N00608 N00437  0.5k
+R_RE5         0 N00608  0.5k
+V_Vi         N01022 0
++SIN 0 10 10k 0 0 0
+R_RL         0 OUT  7.25
+C_C4         N01022 N00478  1u
+C_C5         N00608 OUT  1u
+V_VCC         N00381 0 10
+Q_Q3         N00408 N00478 N00437 BC368
