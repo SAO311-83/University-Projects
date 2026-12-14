@@ -52,3 +52,19 @@ Digital-Electronics/**/*.sw[0-9]*
 Digital-Electronics/**/*.tdo
 Digital-Electronics/**/*.sdo
 Digital-Electronics/**/*.sd[0-9]*
+
+# Local Quartus, ModelSim and Simulink files
+FPGA-Lab/**/db/
+FPGA-Lab/**/incremental_db/
+FPGA-Lab/**/output_files/
+FPGA-Lab/**/work/
+FPGA-Lab/**/slprj/
+FPGA-Lab/**/.qsys_edit/
+FPGA-Lab/**/*.qws
+FPGA-Lab/**/*.sof
+FPGA-Lab/**/*.wlf
+FPGA-Lab/**/*.mti
+FPGA-Lab/**/*.mpf
+FPGA-Lab/**/transcript
+FPGA-Lab/**/*.slxc
+FPGA-Lab/**/*.autosave

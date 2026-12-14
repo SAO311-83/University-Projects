@@ -4,6 +4,15 @@
 
 My engineering coursework at the University of Tehran covers analog electronics, digital logic and software development. Each project includes a guide to the design and its source files.
 
+## [FPGA Lab](FPGA-Lab) · Verilog, SystemVerilog and MATLAB
+
+| Lab | Focus |
+| --- | --- |
+| [01 · UART audio link](FPGA-Lab/01-UART-FIR-Audio) | Trace audio samples from a serial connection through a 64-tap FIR filter. |
+| [02 · DE2 Media Computer](FPGA-Lab/02-DE2-Media-Computer) | Explore the course reference design for a Nios II system and its peripherals. |
+| [03 · FIR architectures](FPGA-Lab/03-FIR-Architectures) | Compare throughput and FPGA resource use in serial and parallel filters. |
+| [04 · Avalon audio accelerator](FPGA-Lab/04-Avalon-Audio-Accelerator) | Study a partial hardware design for averaging audio samples and a C routine for VGA output. |
+
 ## [Digital Electronics](Digital-Electronics) · HSPICE, S-Edit and L-Edit
 
 | Project | Design question |

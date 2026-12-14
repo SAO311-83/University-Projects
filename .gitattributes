@@ -15,3 +15,10 @@ Digital-Electronics/**/*.sp linguist-language=SPICE
 Digital-Electronics/**/*.l linguist-vendored=true
 Digital-Electronics/**/*.lib linguist-vendored=true
 Digital-Electronics/**/*.pm linguist-vendored=true
+FPGA-Lab/**/*.wav binary
+FPGA-Lab/**/*.fda binary
+FPGA-Lab/**/*.slx binary
+FPGA-Lab/**/*.v linguist-language=Verilog
+FPGA-Lab/**/*.m linguist-language=MATLAB
+FPGA-Lab/02-DE2-Media-Computer/quartus/** linguist-vendored=true
+FPGA-Lab/03-FIR-Architectures/hdlsrc/** linguist-generated=true
