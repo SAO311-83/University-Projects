@@ -1,0 +1,19 @@
+int n, x
+int a[11]
+
+Scan(n, x)
+
+for(0 _ n -1)
+	scan(a[i])
+a[n] = x
+
+for (0 _ n){
+	j = i;
+	while(a[j] < a[j - 1] && j > 0){
+		swap(a[j], a[j - 1])
+		j--
+	}
+}
+
+For (0 _ n)
+	print(a[i])

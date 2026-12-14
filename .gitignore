@@ -1,0 +1,22 @@
+# Local editor and OS files
+.DS_Store
+._*
+.vscode/
+.idea/
+*.swp
+
+# Build artifacts
+a.out
+*.o
+*.out
+*.exe
+*.dSYM/
+build/
+
+# Local data
+.env
+.env.*
+accounts.txt
+posts.txt
+Basic-Programming/Labs/08-File-IO/out.txt
+Basic-Programming/Labs/08-File-IO/output.txt
