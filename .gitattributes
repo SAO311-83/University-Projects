@@ -31,3 +31,6 @@ Control-Systems-Lab/**/*.slx binary
 Communication-Systems/**/*.m linguist-language=MATLAB
 Communication-Systems/**/*.wav binary
 Communication-Systems/**/*.mat binary
+Object-Oriented-Modeling-of-Digital-Systems/**/*.v linguist-language=Verilog
+Object-Oriented-Modeling-of-Digital-Systems/**/*.h linguist-language=C++
+Object-Oriented-Modeling-of-Digital-Systems/**/*.jpg binary

@@ -85,3 +85,6 @@ Communication-Systems/02-Noise-and-Quantization/out/*
 !Communication-Systems/02-Noise-and-Quantization/out/B0/
 Communication-Systems/02-Noise-and-Quantization/out/B0/**/*.mat
 !Communication-Systems/02-Noise-and-Quantization/out/B0/*/mat/sine_*_x_clean.mat
+Object-Oriented-Modeling-of-Digital-Systems/**/sim
+Object-Oriented-Modeling-of-Digital-Systems/**/*.vcd
+Object-Oriented-Modeling-of-Digital-Systems/**/examples/systemc/arman

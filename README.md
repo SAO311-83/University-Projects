@@ -4,6 +4,14 @@
 
 My engineering coursework at the University of Tehran covers communication systems, control systems, analog electronics, digital logic and software development. Each project includes a guide to the design and its source files.
 
+## [Object-Oriented Modeling of Digital Systems](Object-Oriented-Modeling-of-Digital-Systems) · C++, Verilog and SystemC
+
+| Assignment | Focus |
+| --- | --- |
+| [01 · Gate-level simulator](Object-Oriented-Modeling-of-Digital-Systems/01-Gate-Level-Simulator) | Read a Verilog netlist in C++ and trace output changes as gate delays expire. |
+| [02 · Four-input logic circuit](Object-Oriented-Modeling-of-Digital-Systems/02-Four-Input-Logic-Circuit) | Model a Boolean function with five gate objects and evaluate it until the wires settle. |
+| [03 · Approximate multiplier](Object-Oriented-Modeling-of-Digital-Systems/03-Approximate-Multiplier) | Model a 16-bit multiplier in SystemC using an 8-bit radix-2 core and a behavioral alternative. |
+
 ## [Principles of Communication Systems](Communication-Systems) · MATLAB
 
 | Assignment | Focus |
