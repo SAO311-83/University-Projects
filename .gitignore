@@ -40,3 +40,15 @@ Electronics-I/**/*.DBK
 Electronics-I/**/*.dat
 Electronics-I/**/*.sim.1OP
 Electronics-I/**/*.sim.mif
+
+# HSPICE results and Tanner backups
+Digital-Electronics/**/*.lis
+Digital-Electronics/**/*.st[0-9]*
+Digital-Electronics/**/*.tr[0-9]*
+Digital-Electronics/**/*.mt[0-9]*
+Digital-Electronics/**/*.ic[0-9]*
+Digital-Electronics/**/*.pa[0-9]*
+Digital-Electronics/**/*.sw[0-9]*
+Digital-Electronics/**/*.tdo
+Digital-Electronics/**/*.sdo
+Digital-Electronics/**/*.sd[0-9]*

@@ -4,6 +4,16 @@
 
 My engineering coursework at the University of Tehran covers analog electronics, digital logic and software development. Each project includes a guide to the design and its source files.
 
+## [Digital Electronics](Digital-Electronics) · HSPICE, S-Edit and L-Edit
+
+| Project | Design question |
+| --- | --- |
+| [01 · MOSFETs and CMOS gates](Digital-Electronics/01-MOSFET-and-CMOS-Gates) | How does PMOS width shift an inverter’s switching point? |
+| [02 · OAI21 gate](Digital-Electronics/02-OAI21-Gate) | How do input transitions and temperature affect delay? |
+| [03 · CMOS logic styles](Digital-Electronics/03-CMOS-Logic-Styles) | How do static CMOS and DCVSL compare, and why does a dynamic NAND lose charge? |
+| [04 · 101 sequence detector](Digital-Electronics/04-Sequence-Detector) | How fast can a register and its next-state logic detect overlapping matches? |
+| [05 · NAND and counter layouts](Digital-Electronics/05-IC-Layout) | How do a NAND gate and a four-bit counter translate into physical layouts? |
+
 ## [Electronics I](Electronics-I) · OrCAD and PSpice
 
 The final project builds a three-stage transistor amplifier from the load back to the source. The [English report](Electronics-I/reports/electronics-i-en.pdf) and [Persian submission](Electronics-I/reports/electronics-i-fa.pdf) cover all three designs.

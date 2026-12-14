@@ -9,3 +9,9 @@ Electronics-I/**/*.cir text eol=crlf
 Electronics-I/**/*.prb text eol=crlf
 Electronics-I/**/*.sim text eol=crlf
 Electronics-I/**/*.ALS text eol=crlf
+Digital-Electronics/**/*.sdb binary
+Digital-Electronics/**/*.tdb binary
+Digital-Electronics/**/*.sp linguist-language=SPICE
+Digital-Electronics/**/*.l linguist-vendored=true
+Digital-Electronics/**/*.lib linguist-vendored=true
+Digital-Electronics/**/*.pm linguist-vendored=true
