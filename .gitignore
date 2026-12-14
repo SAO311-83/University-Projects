@@ -78,3 +78,10 @@ Control-Systems-Lab/**/*.asv
 Control-Systems-Lab/**/*.slxc
 Control-Systems-Lab/**/slprj/
 Control-Systems-Lab/**/*.autosave
+Communication-Systems/**/*.asv
+Communication-Systems/**/*.autosave
+Communication-Systems/01-Analog-Modulation/out/
+Communication-Systems/02-Noise-and-Quantization/out/*
+!Communication-Systems/02-Noise-and-Quantization/out/B0/
+Communication-Systems/02-Noise-and-Quantization/out/B0/**/*.mat
+!Communication-Systems/02-Noise-and-Quantization/out/B0/*/mat/sine_*_x_clean.mat

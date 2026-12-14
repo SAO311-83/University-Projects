@@ -2,7 +2,14 @@
 
 **Arman Ouraie** · College of Engineering, University of Tehran
 
-My engineering coursework at the University of Tehran covers control systems, analog electronics, digital logic and software development. Each project includes a guide to the design and its source files.
+My engineering coursework at the University of Tehran covers communication systems, control systems, analog electronics, digital logic and software development. Each project includes a guide to the design and its source files.
+
+## [Principles of Communication Systems](Communication-Systems) · MATLAB
+
+| Assignment | Focus |
+| --- | --- |
+| [01 · Analog modulation and signal recovery](Communication-Systems/01-Analog-Modulation) | Compare six modulation schemes using four recordings and a 400 Hz tone. |
+| [02 · Channel noise and uniform quantization](Communication-Systems/02-Noise-and-Quantization) | Compare signal recovery at four noise levels and measure quantization error. |
 
 ## [Control Systems Lab](Control-Systems-Lab) · MATLAB, Simulink and Simscape
 

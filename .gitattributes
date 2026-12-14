@@ -28,3 +28,6 @@ Linear-Control-Systems/**/*.slx binary
 Linear-Control-Systems/**/nyqlog.m linguist-vendored=true
 Control-Systems-Lab/**/*.m linguist-language=MATLAB
 Control-Systems-Lab/**/*.slx binary
+Communication-Systems/**/*.m linguist-language=MATLAB
+Communication-Systems/**/*.wav binary
+Communication-Systems/**/*.mat binary
