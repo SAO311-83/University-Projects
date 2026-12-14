@@ -74,3 +74,7 @@ Linear-Control-Systems/**/*.asv
 Linear-Control-Systems/**/*.slxc
 Linear-Control-Systems/**/slprj/
 Linear-Control-Systems/**/*.autosave
+Control-Systems-Lab/**/*.asv
+Control-Systems-Lab/**/*.slxc
+Control-Systems-Lab/**/slprj/
+Control-Systems-Lab/**/*.autosave

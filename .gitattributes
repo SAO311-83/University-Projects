@@ -26,3 +26,5 @@ Linear-Control-Systems/**/*.m linguist-language=MATLAB
 Linear-Control-Systems/**/*.mat binary
 Linear-Control-Systems/**/*.slx binary
 Linear-Control-Systems/**/nyqlog.m linguist-vendored=true
+Control-Systems-Lab/**/*.m linguist-language=MATLAB
+Control-Systems-Lab/**/*.slx binary

@@ -4,6 +4,16 @@
 
 My engineering coursework at the University of Tehran covers control systems, analog electronics, digital logic and software development. Each project includes a guide to the design and its source files.
 
+## [Control Systems Lab](Control-Systems-Lab) · MATLAB, Simulink and Simscape
+
+| Lab | Focus |
+| --- | --- |
+| [01 · Poles, zeros and feedback](Control-Systems-Lab/01-Poles-Zeros-and-Feedback) | Compare step, impulse and sine wave responses and study pole cancellation. |
+| [02 · DC motor and mechanical models](Control-Systems-Lab/02-DC-Motor-and-Mechanics) | Model a motor in four ways and control the angle of a pendulum. |
+| [03 · Time response measurements](Control-Systems-Lab/03-Time-Response-Measurements) | Compare oscilloscope readings with calculated rise time, settling time and overshoot. |
+| [04 · DC motor frequency response](Control-Systems-Lab/04-DC-Motor-Frequency-Response) | Use encoder signals and a frequency sweep to estimate motor speed and bandwidth. |
+| [05 · Curve fitting](Control-Systems-Lab/05-Curve-Fitting) | Load nine data points into the MATLAB Curve Fitting app. |
+
 ## [Linear Control Systems](Linear-Control-Systems) · MATLAB and Simulink
 
 | Task | Focus |
