@@ -1,0 +1,13 @@
+text,option1,option2,option3,option4,answer,difficulty,subject
+What is 7 times 8?,48,54,56,64,3,easy,Math
+What is the square root of 81?,8,9,11,12,2,easy,Math
+How many edges does a cube have?,6,8,10,12,4,easy,Math
+Which number is prime?,21,29,33,39,2,medium,Math
+What is the slope of y = 3x + 1?,1,2,3,4,3,medium,Math
+How many subsets does a five-element set have?,10,25,32,120,3,hard,Math
+Which structure uses FIFO order?,Stack,Queue,Set,Tree,2,easy,CS
+Which type holds a truth value in C++?,bool,string,char,void,1,easy,CS
+How many bits are in a four-byte word with eight-bit bytes?,4,16,32,64,3,easy,CS
+Which container keeps unique sorted keys by default?,vector,queue,set,list,3,medium,CS
+Which traversal uses a queue?,Preorder,Inorder,Breadth-first,Postorder,3,medium,CS
+What is the height in edges of a perfect binary tree with 31 nodes?,3,4,5,6,2,hard,CS

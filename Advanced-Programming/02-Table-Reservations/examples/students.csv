@@ -1,0 +1,5 @@
+id,name,friend_id,enemy_id
+1,Alex,2,3
+2,Robin,1,4
+3,Casey,4,1
+4,Jamie,3,2

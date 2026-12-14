@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Add Event</title>
+  <style>
+    body {
+      background: #f4f6f9;
+      font-family: 'Segoe UI', sans-serif;
+      display: flex;
+      height: 100vh;
+      justify-content: center;
+      align-items: center;
+      margin: 0;
+    }
+    .form-container {
+      background: white;
+      padding: 40px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      width: 400px;
+      text-align: center;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+    button {
+      background: #3498db;
+      color: white;
+      padding: 10px;
+      border: none;
+      border-radius: 6px;
+      width: 100%;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+    button:hover {
+      background: #2980b9;
+    }
+  </style>
+</head>
+<body>
+  <div class="form-container">
+    <h2>Add New Event</h2>
+    <form action="/add-event" method="POST">
+      <input name="title" type="text" placeholder="Title" required>
+      <input name="date" type="text" placeholder="Date (e.g. 1403/05/01)" required>
+      <input name="start_time" type="number" placeholder="Start Hour (e.g. 10)" required>
+      <input name="duration" type="number" placeholder="Duration (hours)" required>
+      <textarea name="description" placeholder="Description (optional)" rows="3"></textarea>
+      <button type="submit">Create Event</button>
+    </form>
+  </div>
+</body>
+</html>

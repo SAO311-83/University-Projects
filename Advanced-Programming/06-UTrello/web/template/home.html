@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dashboard - Home</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      display: flex;
+      height: 100vh;
+    }
+
+    nav {
+      width: 220px;
+      background-color: #2c3e50;
+      color: white;
+      padding: 20px;
+    }
+
+    nav h2 {
+      font-size: 22px;
+      margin-bottom: 30px;
+    }
+
+    nav a {
+      display: block;
+      color: white;
+      text-decoration: none;
+      padding: 10px;
+      margin-bottom: 10px;
+      border-radius: 5px;
+      background-color: #34495e;
+      transition: background 0.3s;
+    }
+
+    nav a:hover {
+      background-color: #1abc9c;
+    }
+
+    main {
+      flex: 1;
+      padding: 40px;
+      background-color: #f4f4f4;
+    }
+
+    main h1 {
+      margin-top: 0;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <h2>UTrello Panel</h2>
+    <p>👤 {{username}}</p>
+    <a href="/add_task">➕ Add Task</a>
+    <a href="/report">📊 Report</a>
+    <a href="/invites">📩 Invitations</a>
+    <a href="/logout">🚪 Logout</a>
+  </nav>
+
+  <main>
+    <h1>Welcome, {{username}}!</h1>
+    <p>Select an option from the menu to get started.</p>
+  </main>
+</body>
+</html>

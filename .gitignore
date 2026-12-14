@@ -20,3 +20,9 @@ accounts.txt
 posts.txt
 Basic-Programming/Labs/08-File-IO/out.txt
 Basic-Programming/Labs/08-File-IO/output.txt
+
+# Advanced Programming build outputs and generated templates
+Advanced-Programming/04-Exam-Generator/interactive
+Advanced-Programming/05-Balloon-Defense/TD
+Advanced-Programming/06-UTrello/**/UTrello
+Advanced-Programming/06-UTrello/web/.template/

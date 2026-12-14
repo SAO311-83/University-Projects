@@ -2,7 +2,19 @@
 
 **Arman Ouraie** · College of Engineering, University of Tehran
 
-A collection of my university programming projects, homework, and lab exercises. Each course has its own folder. The links below lead directly to the source files and notes for each project or exercise set.
+My programming coursework at the University of Tehran, organized by course and assignment. Each project includes a guide to the source, examples, and the design decisions behind it.
+
+## [Advanced Programming](Advanced-Programming) · C++
+
+| Project | What to explore |
+| --- | --- |
+| [00 · Caesar cipher](Advanced-Programming/00-Caesar-Cipher) | Shift letters with wraparound while preserving case and spaces. |
+| [01 · Task tracker](Advanced-Programming/01-Task-Tracker) | Index tasks by employee and employees by task to generate three reports. |
+| [02 · Table reservations](Advanced-Programming/02-Table-Reservations) | Rank seats by distance and location, then manage capacity and waiting lists. |
+| [03 · Recursive problems](Advanced-Programming/03-Recursive-Problems) | Build nested fractions, distribute gifts, and search for a menu within a budget. |
+| [04 · Exam generator](Advanced-Programming/04-Exam-Generator) | Turn answer history into a personalized practice test. |
+| [05 · Balloon Defense](Advanced-Programming/05-Balloon-Defense) | Explore an SFML team game with a tile map, timed waves, and three tower types. |
+| [06 · UTrello](Advanced-Programming/06-UTrello) | Follow a calendar from a command-line prototype to a web application with shared invitations. |
 
 ## [Basic Programming](Basic-Programming) · C
 
@@ -32,6 +44,6 @@ A collection of my university programming projects, homework, and lab exercises.
 | [08 · File input and output](Basic-Programming/Labs/08-File-IO) | Block reads, stream positions, and record parsing |
 | [09 · Linked lists](Basic-Programming/Labs/09-Linked-Lists) | Insertion, lookup, and deletion of student records |
 
-### Reading the code
+## Reading the code
 
 The numbering follows the original coursework. Many exercises have their own entry points, and some are incomplete drafts or debugging examples. The code has been organized and translated into English for this collection. Student records use fictional data.
