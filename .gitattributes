@@ -1,0 +1,3 @@
+*.pdf binary
+Logic-Circuits/**/netlists/*.sv linguist-generated=true
+Logic-Circuits/**/synthesis/synth.v linguist-generated=true

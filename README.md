@@ -2,7 +2,17 @@
 
 **Arman Ouraie** · College of Engineering, University of Tehran
 
-My programming coursework at the University of Tehran, organized by course and assignment. Each project includes a guide to the source, examples, and the design decisions behind it.
+My engineering coursework at the University of Tehran spans digital logic, C++ applications and C programming. Each project has its own source guide and supporting materials.
+
+## [Logic Circuits](Logic-Circuits) · SystemVerilog
+
+| Project | What to explore |
+| --- | --- |
+| [01 · CMOS gates and multiplexers](Logic-Circuits/01-CMOS-and-Multiplexers) | Compare four ways to select one of four inputs, from transistor switches to a mux tree. |
+| [02 · Two-bit adders](Logic-Circuits/02-Two-Bit-Adders) | Follow carry propagation through NOR and multiplexer designs under the same input transitions. |
+| [03 · 16-bit ALU](Logic-Circuits/03-16-Bit-ALU) | Compare behavioral and dataflow descriptions with their archived Yosys gate counts. |
+| [04 · Registers and shift chains](Logic-Circuits/04-Registers-and-Shifters) | See how assignment order affects the movement of data through clocked stages. |
+| [05 · Restoring divider](Logic-Circuits/05-Restoring-Divider) | Trace an 8-bit division through its datapath and controller in the [illustrated report](Logic-Circuits/05-Restoring-Divider/reports/divider-design.pdf). |
 
 ## [Advanced Programming](Advanced-Programming) · C++
 

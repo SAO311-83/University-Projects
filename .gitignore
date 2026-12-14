@@ -26,3 +26,11 @@ Advanced-Programming/04-Exam-Generator/interactive
 Advanced-Programming/05-Balloon-Defense/TD
 Advanced-Programming/06-UTrello/**/UTrello
 Advanced-Programming/06-UTrello/web/.template/
+
+# Local HDL simulator outputs
+Logic-Circuits/**/work/
+Logic-Circuits/**/*.bak
+Logic-Circuits/**/*.wlf
+Logic-Circuits/**/*.mpf
+Logic-Circuits/**/*.mti
+Logic-Circuits/**/transcript
