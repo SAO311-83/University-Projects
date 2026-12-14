@@ -2,7 +2,16 @@
 
 **Arman Ouraie** · College of Engineering, University of Tehran
 
-My engineering coursework at the University of Tehran covers analog electronics, digital logic and software development. Each project includes a guide to the design and its source files.
+My engineering coursework at the University of Tehran covers control systems, analog electronics, digital logic and software development. Each project includes a guide to the design and its source files.
+
+## [Linear Control Systems](Linear-Control-Systems) · MATLAB and Simulink
+
+| Task | Focus |
+| --- | --- |
+| [01 · MATLAB fundamentals](Linear-Control-Systems/01-MATLAB-Fundamentals) | Work with matrices and plot a sine wave. |
+| [04 · Step response and root locus](Linear-Control-Systems/04-Step-Response-and-Root-Locus) | Compare three Simulink models and trace poles as gain changes. |
+| [05 · Bode plots](Linear-Control-Systems/05-Bode-Plots) | Compare a frequency sweep with MATLAB’s Bode plot. |
+| [06 · Stability and controller design](Linear-Control-Systems/06-Stability-and-Controller-Design) | Use Nyquist plots and design controllers for error, overshoot and phase margin targets. |
 
 ## [FPGA Lab](FPGA-Lab) · Verilog, SystemVerilog and MATLAB
 

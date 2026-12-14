@@ -22,3 +22,7 @@ FPGA-Lab/**/*.v linguist-language=Verilog
 FPGA-Lab/**/*.m linguist-language=MATLAB
 FPGA-Lab/02-DE2-Media-Computer/quartus/** linguist-vendored=true
 FPGA-Lab/03-FIR-Architectures/hdlsrc/** linguist-generated=true
+Linear-Control-Systems/**/*.m linguist-language=MATLAB
+Linear-Control-Systems/**/*.mat binary
+Linear-Control-Systems/**/*.slx binary
+Linear-Control-Systems/**/nyqlog.m linguist-vendored=true

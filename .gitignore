@@ -68,3 +68,9 @@ FPGA-Lab/**/*.mpf
 FPGA-Lab/**/transcript
 FPGA-Lab/**/*.slxc
 FPGA-Lab/**/*.autosave
+
+# MATLAB and Simulink temporary files
+Linear-Control-Systems/**/*.asv
+Linear-Control-Systems/**/*.slxc
+Linear-Control-Systems/**/slprj/
+Linear-Control-Systems/**/*.autosave
