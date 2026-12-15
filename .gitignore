@@ -97,3 +97,6 @@ Core-Based-Embedded-System-Design/**/transcript
 Core-Based-Embedded-System-Design/**/*.mpf
 Core-Based-Embedded-System-Design/**/*.mti
 Core-Based-Embedded-System-Design/**/*.vstf
+Artificial-Intelligence/**/.ipynb_checkpoints/
+Artificial-Intelligence/**/__pycache__/
+Artificial-Intelligence/05-PyTorch-XOR/our_model.tar

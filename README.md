@@ -2,7 +2,18 @@
 
 **Arman Ouraie** · College of Engineering, University of Tehran
 
-My engineering coursework at the University of Tehran covers embedded systems, communication systems, control systems, analog electronics, digital logic and software development. Each project includes a guide to the design and its source files.
+My engineering coursework at the University of Tehran covers artificial intelligence, embedded systems, communication systems, control systems, analog electronics, digital logic and software development. Each project includes a guide to the design and its source files.
+
+## [Artificial Intelligence](Artificial-Intelligence) · Python and PyTorch
+
+| Project | Focus |
+| --- | --- |
+| [01 · Snake with portals](Artificial-Intelligence/01-Snake-Search) | Compare five search strategies across ten maps with portals and walls. |
+| [02A · Melody reconstruction](Artificial-Intelligence/02A-Genetic-Melody-Reconstruction) | Evolve a sequence of pitches and listen to two synthesized versions. |
+| [02B · Checkers](Artificial-Intelligence/02B-Checkers-Minimax) | Measure how alpha-beta pruning changes the time needed to choose moves. |
+| [03 · MountainCar](Artificial-Intelligence/03-MountainCar-Q-Learning) | Train a Q-learning agent and compare exploration schedules, grid sizes and rewards. |
+| [04 · Classification](Artificial-Intelligence/04-Classification) | Predict message loss, spam, burnout, route safety and music preferences. |
+| [05 · XOR with PyTorch](Artificial-Intelligence/05-PyTorch-XOR) | Train a small neural network and visualize its decision boundary. |
 
 ## [Core-Based Embedded System Design](Core-Based-Embedded-System-Design) · RISC-V, Verilog, SystemVerilog and C++
 

@@ -40,3 +40,5 @@ Core-Based-Embedded-System-Design/**/*.hex linguist-generated=true
 Core-Based-Embedded-System-Design/**/hardware/cpu/** linguist-vendored=true
 Core-Based-Embedded-System-Design/**/hardware/cpu_aftab/** linguist-vendored=true
 Core-Based-Embedded-System-Design/**/hardware/accelerator/** linguist-vendored=true
+Artificial-Intelligence/**/*.wav binary
+Artificial-Intelligence/**/*.png binary
