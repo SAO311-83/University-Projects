@@ -1,0 +1,18 @@
+{
+  "l2": {
+    "activation_min": 0.0,
+    "activation_max": 16.317955017089844,
+    "activation_scale": 1.0878636837005615,
+    "activation_zero_point": 0.0,
+    "weight_scale_min": 0.06969666481018066,
+    "weight_scale_max": 0.06969666481018066
+  },
+  "l3": {
+    "activation_min": 0.0,
+    "activation_max": 14.699830055236816,
+    "activation_scale": 0.979988694190979,
+    "activation_zero_point": 0.0,
+    "weight_scale_min": 0.05766817927360535,
+    "weight_scale_max": 0.05766817927360535
+  }
+}

@@ -1,0 +1,91 @@
+diff --git a/main.py b/main.py
+index 4556e69..d27cddf 100644
+--- a/main.py
++++ b/main.py
+@@ -33,4 +33,5 @@ from pruning import (
+ from trainers import train_model, evaluate_classification, evaluate_regression
+ from converters.export_onnx import export_to_onnx
++from quantization.calibrated_quantizer import add_calibrated_quantization
+ 
+ 
+@@ -666,4 +667,52 @@ def run_pipeline(args: argparse.Namespace) -> None:
+         print(f"Saved PyTorch weights to {final_weights_path}")
+ 
++
++    if getattr(args, 'calib_quant', False):
++        if calib_loader is None:
++            raise ValueError("--calib-quant requires --dataset-file so calibration data can be loaded.")
++
++        print(
++            "Applying calibration-based fake quantization "
++            f"(W{args.calib_weight_bits}/A{args.calib_activation_bits}, "
++            f"calibration batches={args.num_calibration_batches})..."
++        )
++
++        exclude_layers = [
++            item.strip()
++            for item in str(args.calib_exclude_layers).split(',')
++            if item.strip()
++        ]
++
++        ranges_path = None
++        if getattr(args, 'calib_save_ranges', False):
++            ranges_path = args.calib_ranges_path or os.path.join(
++                args.output_dir,
++                f"{artifact_name}_calib_ranges.json"
++            )
++
++        model = add_calibrated_quantization(
++            model,
++            calibration_loader=calib_loader,
++            weight_bits=args.calib_weight_bits,
++            activation_bits=args.calib_activation_bits,
++            quantize_first_layer=args.calib_quantize_first_layer,
++            quantize_last_layer=args.calib_quantize_last_layer,
++            per_channel_weights=args.calib_per_channel_weights,
++            num_calibration_batches=args.num_calibration_batches,
++            exclude_layers=exclude_layers,
++            save_ranges_path=ranges_path,
++        )
++
++        artifact_name = (
++            f"{artifact_name}_calibq_"
++            f"w{args.calib_weight_bits}a{args.calib_activation_bits}"
++        )
++
++        if args.calib_per_channel_weights:
++            artifact_name = f"{artifact_name}_pcw"
++
++        if ranges_path is not None:
++            print(f"Saved calibration ranges to {ranges_path}")
++
+     metric = eval_fn(model, test_loader, device=device)
+     if args.classification:
+@@ -742,4 +791,27 @@ def parse_args() -> argparse.Namespace:
+                         help='Comma-separated exact module names to skip, e.g. fc2,l3.')
+ 
++
++    # Calibration-based fake quantization controls.
++    parser.add_argument('--calib-quant', type=str2bool, default=False,
++                        help='Apply calibration-based fake quantization in PyTorch before ONNX export.')
++    parser.add_argument('--calib-weight-bits', type=int, default=8,
++                        help='Number of bits for calibrated weight quantization.')
++    parser.add_argument('--calib-activation-bits', type=int, default=8,
++                        help='Number of bits for calibrated activation quantization.')
++    parser.add_argument('--num-calibration-batches', type=int, default=10,
++                        help='Number of batches used for activation calibration.')
++    parser.add_argument('--calib-per-channel-weights', type=str2bool, default=False,
++                        help='Use per-channel symmetric quantization for weights.')
++    parser.add_argument('--calib-exclude-layers', type=str, default='',
++                        help='Comma-separated layer names to exclude from calibrated quantization.')
++    parser.add_argument('--calib-save-ranges', type=str2bool, default=False,
++                        help='Save activation min/max/scale/zero-point values to JSON/CSV.')
++    parser.add_argument('--calib-ranges-path', type=str, default=None,
++                        help='Optional path for saving calibration ranges.')
++    parser.add_argument('--calib-quantize-first-layer', type=str2bool, default=False,
++                        help='Whether to quantize the first Conv2d/Linear layer.')
++    parser.add_argument('--calib-quantize-last-layer', type=str2bool, default=True,
++                        help='Whether to quantize the last Conv2d/Linear layer.')
++
+     # ONNX/quantization/C export controls.
+     parser.add_argument('--quantize', type=str, choices=['none', 'static', 'dynamic'], default='none',

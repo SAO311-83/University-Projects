@@ -1,0 +1,11 @@
+{
+  "variant": "zero_skip_32pe",
+  "configured_pes": 32,
+  "input_features": 17,
+  "output_features": 32,
+  "logic_period_ns": 40,
+  "end_to_end_ns": 6650.0,
+  "end_to_end_logic_cycles": 167,
+  "compute_cycles_without_overhead": 22,
+  "activation_popcount": 22
+}

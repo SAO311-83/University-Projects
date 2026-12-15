@@ -4,6 +4,14 @@
 
 My engineering coursework at the University of Tehran covers artificial intelligence, embedded systems, communication systems, control systems, analog electronics, digital logic and software development. Each project includes a guide to the design and its source files.
 
+## [Hardware Design for Artificial Intelligence Applications](Hardware-for-AI) · PyTorch, ONNX, Verilog and cocotb
+
+| Assignment | Focus |
+| --- | --- |
+| [07 · Pruning and embedded inference](Hardware-for-AI/07-Pruning-and-Embedded-Inference) | Compare pruning during and after training, then explore exported ONNX models and C inference. |
+| [09 · Calibrated quantization](Hardware-for-AI/09-Calibrated-Quantization) | Measure how the number of calibration batches changes activation ranges and quantization steps. |
+| [10 · Bit-serial and zero-skip accelerators](Hardware-for-AI/10-Bit-Serial-and-Zero-Skip-Accelerators) | Compare three accelerator architectures on the same linear layer using RTL simulation. |
+
 ## [Artificial Intelligence](Artificial-Intelligence) · Python and PyTorch
 
 | Project | Focus |

@@ -42,3 +42,9 @@ Core-Based-Embedded-System-Design/**/hardware/cpu_aftab/** linguist-vendored=tru
 Core-Based-Embedded-System-Design/**/hardware/accelerator/** linguist-vendored=true
 Artificial-Intelligence/**/*.wav binary
 Artificial-Intelligence/**/*.png binary
+Hardware-for-AI/**/*.onnx binary
+Hardware-for-AI/**/*.bin binary
+Hardware-for-AI/**/*.patch -text whitespace=-blank-at-eol,-space-before-tab
+Hardware-for-AI/**/frontend/build/*/*.c linguist-generated=true
+Hardware-for-AI/**/*.bat text eol=crlf
+Hardware-for-AI/**/*.sh text eol=lf

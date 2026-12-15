@@ -1,0 +1,62 @@
+Target final pruning sparsity: 61.50% over 5 pruning steps. Using per-step amount: 17.38%.
+Epoch 1/5 [100/938] Loss: 0.878236
+Epoch 1/5 [200/938] Loss: 0.641139
+Epoch 1/5 [300/938] Loss: 0.542476
+Epoch 1/5 [400/938] Loss: 0.485139
+Epoch 1/5 [500/938] Loss: 0.443803
+Epoch 1/5 [600/938] Loss: 0.415278
+Epoch 1/5 [700/938] Loss: 0.390110
+Epoch 1/5 [800/938] Loss: 0.369714
+Epoch 1/5 [900/938] Loss: 0.351245
+Finished epoch 1/5, average loss: 0.344683
+Pruning after epoch 1: 40797/234752 selected parameters are zero (17.38% sparsity).
+Epoch 2/5 [100/938] Loss: 0.166391
+Epoch 2/5 [200/938] Loss: 0.164861
+Epoch 2/5 [300/938] Loss: 0.159941
+Epoch 2/5 [400/938] Loss: 0.156273
+Epoch 2/5 [500/938] Loss: 0.154788
+Epoch 2/5 [600/938] Loss: 0.154640
+Epoch 2/5 [700/938] Loss: 0.154817
+Epoch 2/5 [800/938] Loss: 0.152968
+Epoch 2/5 [900/938] Loss: 0.150826
+Finished epoch 2/5, average loss: 0.150137
+Pruning after epoch 2: 74504/234752 selected parameters are zero (31.74% sparsity).
+Epoch 3/5 [100/938] Loss: 0.102094
+Epoch 3/5 [200/938] Loss: 0.102142
+Epoch 3/5 [300/938] Loss: 0.103837
+Epoch 3/5 [400/938] Loss: 0.106054
+Epoch 3/5 [500/938] Loss: 0.106777
+Epoch 3/5 [600/938] Loss: 0.105968
+Epoch 3/5 [700/938] Loss: 0.103922
+Epoch 3/5 [800/938] Loss: 0.103694
+Epoch 3/5 [900/938] Loss: 0.102987
+Finished epoch 3/5, average loss: 0.103242
+Pruning after epoch 3: 102353/234752 selected parameters are zero (43.60% sparsity).
+Epoch 4/5 [100/938] Loss: 0.082720
+Epoch 4/5 [200/938] Loss: 0.081713
+Epoch 4/5 [300/938] Loss: 0.083807
+Epoch 4/5 [400/938] Loss: 0.083408
+Epoch 4/5 [500/938] Loss: 0.081078
+Epoch 4/5 [600/938] Loss: 0.080465
+Epoch 4/5 [700/938] Loss: 0.079662
+Epoch 4/5 [800/938] Loss: 0.078564
+Epoch 4/5 [900/938] Loss: 0.079392
+Finished epoch 4/5, average loss: 0.078654
+Pruning after epoch 4: 125362/234752 selected parameters are zero (53.40% sparsity).
+Epoch 5/5 [100/938] Loss: 0.068568
+Epoch 5/5 [200/938] Loss: 0.063580
+Epoch 5/5 [300/938] Loss: 0.064261
+Epoch 5/5 [400/938] Loss: 0.063469
+Epoch 5/5 [500/938] Loss: 0.061901
+Epoch 5/5 [600/938] Loss: 0.063899
+Epoch 5/5 [700/938] Loss: 0.062814
+Epoch 5/5 [800/938] Loss: 0.062327
+Epoch 5/5 [900/938] Loss: 0.062687
+Finished epoch 5/5, average loss: 0.063236
+Pruning after epoch 5: 144373/234752 selected parameters are zero (61.50% sparsity).
+Finalized pruning: 144373/234752 selected parameters are zero (61.50% sparsity).
+Saved PyTorch weights to build/mlp_prune_during_refined/during_0_615/mnist_mlp_pruned.pt
+Test accuracy: 96.03%
+Exported ONNX model to build/mlp_prune_during_refined/during_0_615/mnist_mlp_pruned.onnx
+Exported ONNX model to build/mlp_prune_during_refined/during_0_615/mnist_mlp_pruned.onnx
+Pipeline completed successfully.

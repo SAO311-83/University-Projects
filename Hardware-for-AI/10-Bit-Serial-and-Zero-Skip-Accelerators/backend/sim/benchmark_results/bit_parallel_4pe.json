@@ -1,0 +1,11 @@
+{
+  "variant": "bit_parallel_4pe",
+  "configured_pes": 4,
+  "input_features": 17,
+  "output_features": 32,
+  "logic_period_ns": 40,
+  "end_to_end_ns": 12880.0,
+  "end_to_end_logic_cycles": 322,
+  "compute_cycles_without_overhead": 136,
+  "activation_popcount": 22
+}

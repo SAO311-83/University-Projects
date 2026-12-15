@@ -1,0 +1,20 @@
+TOPLEVEL_LANG := verilog
+SIM ?= icarus
+
+ROOT := $(abspath ..)
+HDL := $(ROOT)/hw/hdl
+
+TOPLEVEL := zero_skip_unit_top
+MODULE := test_zero_skip_unit
+
+COMPILE_ARGS += -g2012
+
+VERILOG_SOURCES := \
+	$(HDL)/src/bit_serial/bit_serial_pe.v \
+	$(HDL)/src/zero_skip/priority_encoder_lsb.v \
+	$(HDL)/src/zero_skip/zero_skip_serializer.v \
+	$(HDL)/src/zero_skip/zero_skip_unit_top.v
+
+COCOTB_REDUCED_LOG_FMT := 1
+
+include $(shell cocotb-config --makefiles)/Makefile.sim

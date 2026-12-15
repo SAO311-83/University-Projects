@@ -1,0 +1,7 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+cocotb==1.9.2
+cocotbext-axi==0.1.28
+numpy==2.3.2
+onnx==1.18.0
+torch==2.7.1

@@ -1,0 +1,10 @@
+prune_amount,sparsity_percent,zero_params,total_params,accuracy,accuracy_drop,accepted,output_dir,log_path
+0.605,60.5,142024,234752,96.24,0.5500000000000114,False,build/mlp_prune_during_refined/during_0_605,build/mlp_prune_during_refined/during_0_605/run_log.txt
+0.61,61.0,143198,234752,96.26,0.5300000000000011,False,build/mlp_prune_during_refined/during_0_61,build/mlp_prune_during_refined/during_0_61/run_log.txt
+0.615,61.5,144373,234752,96.03,0.7600000000000051,False,build/mlp_prune_during_refined/during_0_615,build/mlp_prune_during_refined/during_0_615/run_log.txt
+0.62,62.0,145547,234752,96.59,0.20000000000000284,True,build/mlp_prune_during_refined/during_0_62,build/mlp_prune_during_refined/during_0_62/run_log.txt
+0.625,62.5,146720,234752,97.07,-0.2799999999999869,True,build/mlp_prune_during_refined/during_0_625,build/mlp_prune_during_refined/during_0_625/run_log.txt
+0.63,63.0,147892,234752,94.62,2.1700000000000017,False,build/mlp_prune_during_refined/during_0_63,build/mlp_prune_during_refined/during_0_63/run_log.txt
+0.635,63.5,149068,234752,96.88,-0.0899999999999892,True,build/mlp_prune_during_refined/during_0_635,build/mlp_prune_during_refined/during_0_635/run_log.txt
+0.64,64.0,150241,234752,94.53,2.260000000000005,False,build/mlp_prune_during_refined/during_0_64,build/mlp_prune_during_refined/during_0_64/run_log.txt
+0.645,64.5,151415,234752,95.26,1.5300000000000011,False,build/mlp_prune_during_refined/during_0_645,build/mlp_prune_during_refined/during_0_645/run_log.txt

@@ -100,3 +100,17 @@ Core-Based-Embedded-System-Design/**/*.vstf
 Artificial-Intelligence/**/.ipynb_checkpoints/
 Artificial-Intelligence/**/__pycache__/
 Artificial-Intelligence/05-PyTorch-XOR/our_model.tar
+Hardware-for-AI/*/work/
+Hardware-for-AI/**/__pycache__/
+Hardware-for-AI/**/.venv/
+Hardware-for-AI/**/sim_build*/
+Hardware-for-AI/**/results.xml
+Hardware-for-AI/**/*.wlf
+Hardware-for-AI/**/transcript
+Hardware-for-AI/**/*.pt
+
+# Archived pruning results, ONNX exports and C inference examples
+!Hardware-for-AI/07-Pruning-and-Embedded-Inference/frontend/build/
+Hardware-for-AI/**/run_float
+Hardware-for-AI/**/run_quant
+Hardware-for-AI/**/run_lstm_quant
